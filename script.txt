@@ -1,0 +1,41 @@
+This tiny bird just replaced a fifteen dollar a month subscription.
+Hold two keys, talk, and let go. Clean, punctuated text appears wherever your cursor is.
+Slack. Gmail. VS Code. ChatGPT. Anything.
+And it costs zero dollars.
+
+It's called Myna. A free, open-source voice typing app for Windows, sitting on GitHub right now.
+If you've tried Wispr Flow and liked it, but didn't love paying fifteen dollars every single month, Myna does the same everyday job for free.
+And the name? Mynas are the birds that copy human speech. Seemed fitting.
+
+So here's what it actually does.
+Hold Control plus Windows and start talking. Let go, and your words get typed straight into whatever app has focus.
+Want to go hands-free? Tap the shortcut once, talk as long as you need, and tap it again to finish. Hit Escape anytime to cancel.
+The real reason people use tools like this is cleanup. Your ums, your false starts, your "no wait, Wednesday" corrections — they all disappear before the text lands.
+Punctuation, numbered lists, and paragraphs show up where you spoke them. Say "new line" or "bullet point", and Myna formats it on the spot.
+Then there's Command mode. Highlight any text, hold Control, Alt, and Windows, and say "make this friendlier", "translate to Spanish", or "reply saying yes, Thursday works".
+It even adapts to the app you're in. Casual for personal chats, as-spoken for Slack, polished for email, and formal when you need it.
+And if you use weird brand names or technical jargon, drop them into the Dictionary once and Myna spells them right every time.
+
+Now, why use Myna instead of a paid subscription?
+First, it really is free. Myna is MIT licensed and runs on Groq's free tier, using Whisper large-v3 turbo for speech-to-text and open models for cleanup.
+That gives you up to eight hours of transcription a day, and roughly one hundred and fifty cleaned-up dictations a day, with no credit card required.
+And if you ever hit that cleanup limit, Myna still types out what you said with punctuation — just without the AI tidy-up until it resets.
+Second, privacy. Myna has no backend servers, no account to create, and no analytics.
+Your API key stays in Windows Credential Manager, your dictation history is encrypted to your Windows account locally, and Private mode saves nothing at all.
+The floating Myna bar even hides itself from screen shares and recordings by default.
+Third, it stays out of your way. It's a lightweight Python app that idles at around twenty megabytes of memory, and because it's MIT licensed, you can inspect every line of code.
+
+Here's how to set it up on Windows ten or eleven.
+Step one. Head to github dot com slash swole slash myna. Click the green Code button, download the zip, and unzip it somewhere permanent like your Documents folder. Or just git clone it.
+Step two. Double-click Install Myna dot cmd. It creates a private Python environment, installs Python three point thirteen via winget if needed, adds Myna to your Start menu, and launches it.
+Step three. Get your free Groq key. Sign in at console dot groq dot com slash keys, click Create API Key, then back in Myna click Paste my key.
+Step four. Hold Control plus Windows and say hi.
+Watch the small Myna bar at the bottom of your screen. Yellow bars mean it's listening. Blue bars mean Command mode.
+Three dots mean it's writing. A green check means your text just landed. And a red alert just means it needs your Groq key.
+One quick heads-up. If you already have Wispr Flow running, quit it first, because both apps listen for Control plus Windows. You can also rebind every shortcut in Settings.
+And whenever you open the Home dashboard, you get your full daily history, words per minute, your streak, and total hours saved compared to typing.
+
+If this just saved you fifteen bucks a month, hit like and subscribe. It helps the channel a ton, and I cover free, open-source developer tools like this every week.
+
+Myna. Hold two keys, talk, let go. Free, open-source, and private.
+The GitHub link is in the description. Give your keyboard a break, and I'll see you in the next one.

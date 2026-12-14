@@ -1,0 +1,298 @@
+1
+00:00:00,100 --> 00:00:03,450
+This tiny bird just replaced
+a 5-a-month subscription.
+
+2
+00:00:03,750 --> 00:00:06,200
+Hold two keys, talk, and let go.
+
+3
+00:00:06,700 --> 00:00:09,950
+Clean, punctuated text appears
+wherever your cursor is.
+
+4
+00:00:10,050 --> 00:00:14,400
+Slack. Gmail. VS Code.
+ChatGPT. Anything.
+
+5
+00:00:14,700 --> 00:00:16,250
+And it costs zero dollars.
+
+6
+00:00:16,550 --> 00:00:17,700
+It's called Myna.
+
+7
+00:00:17,850 --> 00:00:22,350
+A free, open-source voice typing app
+for Windows, sitting on GitHub right now.
+
+8
+00:00:22,600 --> 00:00:27,300
+If you've tried Wispr Flow and liked it,
+but didn't love paying 5 every month,
+
+9
+00:00:27,500 --> 00:00:30,050
+Myna does the same
+everyday job for free.
+
+10
+00:00:30,300 --> 00:00:34,350
+And the name? Mynas are the birds
+that copy human speech. Seemed fitting.
+
+11
+00:00:34,550 --> 00:00:36,100
+So here's what it actually does.
+
+12
+00:00:36,250 --> 00:00:42,300
+Hold Ctrl + Win and start talking.
+Let go, and your words get typed straight in.
+
+13
+00:00:42,550 --> 00:00:47,400
+Want to go hands-free? Tap the shortcut once,
+talk as long as you need, and tap to finish.
+
+14
+00:00:47,550 --> 00:00:49,750
+Hit Escape anytime to cancel.
+
+15
+00:00:50,150 --> 00:00:53,300
+The real reason people use
+tools like this is cleanup.
+
+16
+00:00:53,450 --> 00:00:58,200
+Your ums, your false starts,
+your "no wait, Wednesday" corrections —
+
+17
+00:00:58,350 --> 00:01:00,450
+they all disappear before the text lands.
+
+18
+00:01:00,650 --> 00:01:04,750
+Punctuation, numbered lists, and paragraphs
+show up where you spoke them.
+
+19
+00:01:04,950 --> 00:01:08,450
+Say "new line" or "bullet point",
+and Myna formats it on the spot.
+
+20
+00:01:08,850 --> 00:01:10,150
+Then there's Command mode.
+
+21
+00:01:10,300 --> 00:01:15,300
+Highlight any text, hold Ctrl, Alt, and Win,
+and say "make this friendlier",
+
+22
+00:01:15,450 --> 00:01:19,050
+"translate to Spanish", or
+"reply saying yes, Thursday works."
+
+23
+00:01:19,400 --> 00:01:21,100
+It even adapts to the app you're in.
+
+24
+00:01:21,250 --> 00:01:26,550
+Casual for personal chats, as-spoken for Slack,
+polished for email, and formal when you need it.
+
+25
+00:01:26,850 --> 00:01:30,400
+And if you use weird brand names
+or technical jargon,
+
+26
+00:01:30,500 --> 00:01:33,450
+drop them into the Dictionary once
+and Myna spells them right every time.
+
+27
+00:01:33,750 --> 00:01:36,550
+Now, why use Myna
+instead of a paid subscription?
+
+28
+00:01:36,750 --> 00:01:40,500
+First, it really is free.
+Myna is MIT licensed and runs on Groq's free tier,
+
+29
+00:01:40,650 --> 00:01:46,200
+using Whisper large-v3 turbo for speech-to-text
+and open models for cleanup.
+
+30
+00:01:46,400 --> 00:01:53,700
+That gives you up to 8 hours of transcription
+and ~150 cleaned-up dictations a day, no card needed.
+
+31
+00:01:53,900 --> 00:02:00,550
+And if you ever hit that cleanup limit,
+Myna still types raw punctuated text until reset.
+
+32
+00:02:01,050 --> 00:02:02,650
+Second, privacy.
+
+33
+00:02:02,850 --> 00:02:07,150
+Myna has no backend servers,
+no account to create, and no analytics.
+
+34
+00:02:07,350 --> 00:02:13,250
+Your API key stays in Windows Credential Manager,
+and local history is encrypted to your account.
+
+35
+00:02:13,450 --> 00:02:15,450
+Private mode saves nothing at all.
+
+36
+00:02:15,650 --> 00:02:19,700
+The floating bar even hides itself
+from screen shares and recordings by default.
+
+37
+00:02:20,000 --> 00:02:21,950
+Third, it stays out of your way.
+
+38
+00:02:22,150 --> 00:02:25,850
+It's a lightweight Python app
+that idles at around 20 MB of memory,
+
+39
+00:02:26,050 --> 00:02:29,450
+and because it's MIT licensed,
+you can inspect every line of code.
+
+40
+00:02:29,900 --> 00:02:32,950
+Here's how to set it up
+on Windows 10 or 11.
+
+41
+00:02:33,250 --> 00:02:36,750
+Step one. Head to github.com/swole/myna.
+
+42
+00:02:36,900 --> 00:02:42,200
+Click Code, download the zip, and unzip it
+somewhere permanent like Documents.
+
+43
+00:02:42,350 --> 00:02:43,450
+Or just git clone it.
+
+44
+00:02:43,700 --> 00:02:46,900
+Step two. Double-click Install Myna.cmd.
+
+45
+00:02:47,100 --> 00:02:51,950
+It creates a private Python environment,
+installs Python 3.13 via winget if needed,
+
+46
+00:02:52,100 --> 00:02:54,450
+adds Myna to your Start menu,
+and launches it.
+
+47
+00:02:54,850 --> 00:02:57,250
+Step three. Get your free Groq key.
+
+48
+00:02:57,400 --> 00:03:01,900
+Sign in at console.groq.com/keys,
+click Create API Key,
+
+49
+00:03:02,050 --> 00:03:04,250
+then back in Myna click Paste my key.
+
+50
+00:03:04,550 --> 00:03:07,600
+Step four. Hold Ctrl + Win and say hi.
+
+51
+00:03:08,050 --> 00:03:10,650
+Watch the small Myna bar
+at the bottom of your screen.
+
+52
+00:03:10,850 --> 00:03:14,600
+Yellow bars mean it's listening.
+Blue bars mean Command mode.
+
+53
+00:03:14,800 --> 00:03:18,900
+Three dots mean it's writing.
+A green check means your text just landed.
+
+54
+00:03:19,100 --> 00:03:21,450
+And a red alert just means
+it needs your Groq key.
+
+55
+00:03:21,900 --> 00:03:23,000
+One quick heads-up.
+
+56
+00:03:23,150 --> 00:03:28,700
+If you already have Wispr Flow running,
+quit it first — both listen for Ctrl + Win.
+
+57
+00:03:28,950 --> 00:03:31,300
+You can also rebind every shortcut in Settings.
+
+58
+00:03:31,550 --> 00:03:35,200
+And whenever you open the Home dashboard,
+you get your full daily history,
+
+59
+00:03:35,350 --> 00:03:38,800
+words per minute, your streak,
+and total hours saved compared to typing.
+
+60
+00:03:39,250 --> 00:03:43,100
+If this just saved you 5 a month,
+hit like and subscribe.
+
+61
+00:03:43,250 --> 00:03:47,600
+It helps the channel a ton, and I cover free,
+open-source developer tools every week.
+
+62
+00:03:47,900 --> 00:03:51,100
+Myna. Hold two keys, talk, let go.
+
+63
+00:03:51,300 --> 00:03:53,550
+Free, open-source, and private.
+
+64
+00:03:53,750 --> 00:03:58,550
+The GitHub link is in the description.
+Give your keyboard a break — I'll see you next time.
