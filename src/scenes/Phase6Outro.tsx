@@ -45,20 +45,23 @@ export const Phase6Outro: React.FC = () => {
           <SpotlightCard padding={10} borderRadius={20} borderColor={COLORS.mynaGoldBorder}>
             <div
               style={{
+                position: "relative",
                 width: 112,
                 height: 112,
                 borderRadius: 14,
                 overflow: "hidden",
+                backgroundColor: "#FFC93C",
               }}
             >
               <Img
                 src={staticFile("assets/banner.png")}
                 style={{
-                  width: "100%",
-                  height: "100%",
-                  objectFit: "cover",
-                  objectPosition: "12% 50%",
-                  transform: "scale(1.45)",
+                  position: "absolute",
+                  left: -183,
+                  top: 2,
+                  width: 312,
+                  height: 109,
+                  maxWidth: "none",
                   display: "block",
                 }}
               />

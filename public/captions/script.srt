@@ -1,7 +1,7 @@
 1
 00:00:00,100 --> 00:00:03,450
 This tiny bird just replaced
-a 5-a-month subscription.
+a $15-a-month subscription.
 
 2
 00:00:03,750 --> 00:00:06,200
@@ -33,7 +33,7 @@ for Windows, sitting on GitHub right now.
 8
 00:00:22,600 --> 00:00:27,300
 If you've tried Wispr Flow and liked it,
-but didn't love paying 5 every month,
+but didn't love paying $15 every month,
 
 9
 00:00:27,500 --> 00:00:30,050
@@ -276,7 +276,7 @@ and total hours saved compared to typing.
 
 60
 00:03:39,250 --> 00:03:43,100
-If this just saved you 5 a month,
+If this just saved you $15 a month,
 hit like and subscribe.
 
 61

@@ -336,25 +336,41 @@ export const Phase1Reveal: React.FC = () => {
           <SpotlightCard padding={24} borderRadius={18}>
             <div
               style={{
+                height: 400,
                 borderRadius: 12,
                 overflow: "hidden",
                 border: `1px solid ${COLORS.hairline}`,
+                backgroundColor: "#FFC93C",
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "center",
               }}
             >
-              <Img
-                src={staticFile("assets/banner.png")}
+              <div
                 style={{
-                  width: "100%",
+                  position: "relative",
+                  width: 440,
                   height: 360,
-                  objectFit: "cover",
-                  objectPosition: "16% 50%",
-                  transform: `scale(${interpolate(f1C, [0, 120], [1.08, 1.18], {
+                  overflow: "hidden",
+                  transform: `scale(${interpolate(f1C, [0, 120], [1.0, 1.07], {
                     extrapolateLeft: "clamp",
                     extrapolateRight: "clamp",
                   }).toFixed(3)})`,
-                  display: "block",
                 }}
-              />
+              >
+                <Img
+                  src={staticFile("assets/banner.png")}
+                  style={{
+                    position: "absolute",
+                    left: -662,
+                    top: -20,
+                    width: 1152,
+                    height: 403,
+                    maxWidth: "none",
+                    display: "block",
+                  }}
+                />
+              </div>
             </div>
           </SpotlightCard>
 

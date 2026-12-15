@@ -209,16 +209,19 @@ export const Phase0Hook: React.FC = () => {
                     borderRadius: 12,
                     overflow: "hidden",
                     border: `1px solid ${COLORS.hairline}`,
-                    backgroundColor: "#101012",
+                    backgroundColor: "#FFC93C",
+                    padding: "36px 8px",
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "center",
                   }}
                 >
                   <Img
                     src={staticFile("assets/banner.png")}
                     style={{
                       width: "100%",
-                      height: 350,
-                      objectFit: "cover",
-                      objectPosition: "center",
+                      height: "auto",
+                      objectFit: "contain",
                       display: "block",
                     }}
                   />
